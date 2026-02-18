@@ -30,9 +30,9 @@ O painel exibe as seguintes análises:
 
 ## 🛠️ Tecnologias Utilizadas
 - **Python**
-- **Pandas** — manipulação e limpeza de dados  
-- **Matplotlib / Seaborn / Plotly** — criação das visualizações  
-- **Jupyter Notebook** — ambiente de desenvolvimento e apresentação  
+- **Excel**
+- **SQL**
+- **Tableau Public e GitHub**  
 
 ---
 
